@@ -11,7 +11,7 @@
 
 | Diamond Sword (`32×32px` scaled) | Health Potion (`32×32px` scaled) |
 | :---: | :---: |
-| ![Diamond Sword](sword.png) | ![health Potion](health-potion.png) |
+| ![Diamond Sword](sword.png) | ![health Potion](healthpotion.png) |
 
 * **Goal:** Design two unmistakable RPG inventory/pickup icons at a compact `32×32px` scale.
 * **Constraint:** Tight `32×32px` grid and a limited `~10–15` color budget, keeping shapes readable as standalone static assets without animation frames.
